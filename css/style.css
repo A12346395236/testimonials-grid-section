@@ -1,0 +1,228 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+    *, *::before, *::after {
+        box-sizing: inherit;
+    }
+
+body {
+    background-color: hsl(210, 46%, 95%);
+    font-family: 'Barlow Semi Condensed', sans-serif;
+    font-size: 13px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 71px 24px;
+}
+
+.content {
+    width: 100%;
+    max-width: 1110px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+article {
+    border-radius: 8px;
+    padding: 26px 32px 32px;
+    box-shadow: 40px 60px 50px -47px rgba(72, 85, 106, 0.25);
+}
+
+.personal-information {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-bottom: 18px;
+}
+
+    .personal-information img {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        border: 2px solid rgba(255, 255, 255, 0.5);
+    }
+
+    .personal-information .name {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+    }
+
+h1 {
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1;
+    margin-bottom: 4px;
+}
+
+h2 {
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1;
+    opacity: 0.5;
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+p {
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.4;
+    opacity: 0.7;
+}
+
+/* Daniel's card */
+.Daniel {
+    background-color: hsl(263, 55%, 52%);
+    color: white;
+}
+
+    .Daniel .personal-information img {
+        border-color: hsl(264, 82%, 70%);
+    }
+
+/* Jonathan's card */
+.Jonathan {
+    background-color: hsl(217, 19%, 35%);
+    color: white;
+}
+
+/* Jeanette's card */
+.Jeanette {
+    background-color: white;
+    color: hsl(217, 19%, 35%);
+}
+
+    .Jeanette h2 {
+        color: hsl(217, 19%, 35%);
+    }
+
+    .Jeanette p {
+        color: hsl(217, 19%, 35%);
+    }
+
+/* Patrick's card */
+.Patrick {
+    background-color: hsl(219, 29%, 14%);
+    color: white;
+}
+
+    .Patrick .personal-information img {
+        border-color: hsl(263, 55%, 52%);
+    }
+
+/* Kira's card */
+.Kira {
+    background-color: white;
+    color: hsl(217, 19%, 35%);
+}
+
+    .Kira h2 {
+        color: hsl(217, 19%, 35%);
+    }
+
+    .Kira p {
+        color: hsl(217, 19%, 35%);
+    }
+
+/* Utility classes removed - using inline opacity instead */
+.white1 {
+    color: hsl(217, 19%, 35%);
+    opacity: 1;
+}
+
+.white2 {
+    color: hsl(217, 19%, 35%);
+    opacity: 0.7;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    color: hsl(217, 19%, 35%);
+    margin-top: 20px;
+}
+
+    .attribution a {
+        color: hsl(228, 45%, 44%);
+    }
+
+/* Tablet layout */
+@media (min-width: 768px) {
+    body {
+        padding: 40px 40px;
+    }
+
+    .content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px 30px;
+    }
+
+    .Daniel {
+        grid-column: 1 / 3;
+        background-image: url('data:image/svg+xml,<svg width="104" height="102" xmlns="http://www.w3.org/2000/svg"><path d="M104 102V59.727H84.114c0-5.871.689-11.182 2.068-15.933 1.379-4.75 3.42-9.287 6.125-13.61C95.01 25.86 98.909 22.257 104 19.375V0c-9.758 4.27-17.712 9.874-23.864 16.813-6.151 6.939-10.712 14.545-13.681 22.818C63.485 47.904 62 59.941 62 75.74V102h42zm-62 0V59.727H22.114c0-5.871.689-11.182 2.068-15.933 1.379-4.75 3.42-9.287 6.125-13.61C33.01 25.86 36.909 22.257 42 19.375V0c-9.652 4.27-17.58 9.874-23.784 16.813C12.01 23.752 7.424 31.358 4.455 39.631 1.485 47.904 0 59.941 0 75.74V102h42z" fill="%239F9AB2" fill-rule="nonzero"/></svg>');
+        background-repeat: no-repeat;
+        background-position: top 0 right 80px;
+    }
+
+    .Patrick {
+        grid-column: 1 / 3;
+    }
+
+    .Kira {
+        grid-column: 1 / 3;
+    }
+}
+
+/* Desktop layout */
+@media (min-width: 1110px) {
+    body {
+        padding: 40px 165px;
+    }
+
+    .content {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, auto);
+        gap: 24px 30px;
+    }
+
+    .Daniel {
+        grid-column: 1 / 3;
+        grid-row: 1;
+        background-image: url('data:image/svg+xml,<svg width="104" height="102" xmlns="http://www.w3.org/2000/svg"><path d="M104 102V59.727H84.114c0-5.871.689-11.182 2.068-15.933 1.379-4.75 3.42-9.287 6.125-13.61C95.01 25.86 98.909 22.257 104 19.375V0c-9.758 4.27-17.712 9.874-23.864 16.813-6.151 6.939-10.712 14.545-13.681 22.818C63.485 47.904 62 59.941 62 75.74V102h42zm-62 0V59.727H22.114c0-5.871.689-11.182 2.068-15.933 1.379-4.75 3.42-9.287 6.125-13.61C33.01 25.86 36.909 22.257 42 19.375V0c-9.652 4.27-17.58 9.874-23.784 16.813C12.01 23.752 7.424 31.358 4.455 39.631 1.485 47.904 0 59.941 0 75.74V102h42z" fill="%239F9AB2" fill-rule="nonzero"/></svg>');
+        background-repeat: no-repeat;
+        background-position: top 0 right 80px;
+    }
+
+    .Jonathan {
+        grid-column: 3 / 4;
+        grid-row: 1;
+    }
+
+    .Jeanette {
+        grid-column: 1 / 2;
+        grid-row: 2;
+    }
+
+    .Patrick {
+        grid-column: 2 / 4;
+        grid-row: 2;
+    }
+
+    .Kira {
+        grid-column: 4 / 5;
+        grid-row: 1 / 3;
+    }
+}
